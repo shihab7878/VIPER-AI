@@ -56,11 +56,6 @@ cd hushai-android
 
 Open in Android Studio (Ladybug or newer). First build is slow (10-15 min) because CMake pulls llama.cpp source via FetchContent — needs internet for the first build.
 
-Tested with:
-- Android Studio Ladybug
-- NDK 27
-- CMake 3.22.1
-- SDK 36
 
 Run on a physical ARM64 device (Android 10+). Emulator works but inference will be unusably slow.
 
