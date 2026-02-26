@@ -1,6 +1,6 @@
 # Hush AI — Offline AI for Android
 
-Runs Qwen3 models locally on your phone. No internet required. No data collection. No cloud. No accounts.
+Runs Qwen3 models on your phone. No internet, no cloud, no data collection.
 
 ## Why another local LLM app?
 
